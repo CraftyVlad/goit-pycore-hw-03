@@ -5,8 +5,9 @@ def get_days_from_today(date):
         date_obj = datetime.strptime(date, "%Y-%m-%d")
         today = datetime.today()
         delta = today - date_obj
-        print(delta.days)
+        return delta.days
     except ValueError:
         print("invalid date format, use YYYY-MM-DD")
-        
-get_days_from_today("2026-08-01")
+        return
+
+print(get_days_from_today("2026-08-01"))
